@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">   
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap E-commerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container my-4">
+        <!-- Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-3">
+            <h1>FRUITS HUB </h1>
+            <button class="btn btn-primary d-lg-none" onclick="scrollToCart()">Go to Cart</button>
+        </div>
+
+        <!-- Main Workspace Split Layout -->
+        <div class="row g-4">
+            
+            <!-- Left Panel: 3x3 Product Grid (Takes 8 out of 12 spaces on laptop) -->
+            <div class="col-lg-8">
+                <div class="ecommerce-grid">
+                    
+                    <!-- Item 1 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" alt="Apple"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">Apple</h3>
+                            <p class="item-price">Rs 40.00</p>
+                            <button class="buy-btn" onclick="addToCart('Apple', 40.00)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('Apple', 40.00)">Remove from Cart</button>              
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg" alt="Banana"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">Banana</h3>
+                            <p class="item-price">Rs 29.99 </p>
+                            <button class="buy-btn" onclick="addToCart('Banana', 29.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('Banana', 29.99)">Remove from Cart</button>         
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg" alt="Orange"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">oranges</h3>
+                            <p class="item-price">Rs 70.99</p>
+                            <button class="buy-btn" onclick="addToCart('oranges', 70.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('oranges', 70.99)">Remove from Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg" alt="Mango"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">mango</h3>
+                            <p class="item-price">Rs 50.99</p>
+                            <button class="buy-btn" onclick="addToCart('mango', 50.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('mango', 50.99)">Remove from Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Table_grapes_on_white.jpg" alt="Grapes"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">grapes</h3>
+                            <p class="item-price">Rs 30.99</p>
+                            <button class="buy-btn" onclick="addToCart('grapes', 30.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('grapes', 30.99)">Remove from Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Pineapple_and_cross_section.jpg" alt="Pineapple"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">pineapple</h3>
+                            <p class="item-price">Rs 29.99</p>
+                            <button class="buy-btn" onclick="addToCart('pineapple', 29.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('pineapple', 29.99)">Remove from Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Item 7 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg" alt="Strawberry"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">Strawberry</h3>
+                            <p class="item-price">Rs 59.99</p>
+                            <button class="buy-btn" onclick="addToCart('strawberry', 59.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('strawberry', 59.99)">Remove from Cart</button>
+
+                        </div>
+                    </div>
+
+                    <!-- Item 8 -->
+                    <div class="item">
+                        <div class="item-img"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Kiwi_aka.jpg" alt="Kiwi"></div>
+                        <div class="item-details">
+                            <h3 class="item-name">kiwi</h3>
+                            <p class="item-price">Rs 35.99</p>
+                            <button class="buy-btn" onclick="addToCart('kiwi', 35.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('kiwi', 35.99)">Remove from Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Item 9 -->
+                    <div class="item">
+                        <div class="item-img"><div class="item-img">
+<img src="https://images.unsplash.com/photo-1589984662646-e7b2e4962f18?w=500" alt="Watermelon Slices"></div></div>
+                        <div class="item-details">
+                            <h3 class="item-name">watermelon</h3>
+                            <p class="item-price">Rs 39.99</p>
+                            <button class="buy-btn" onclick="addToCart('watermelon', 39.99)">Add to Cart</button><br>
+                                                        <button class="buy-btn" onclick="RemovefromCart('watermelon', 39.99)">Remove from Cart</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Panel: The Cart View (Takes remaining 4 spaces on laptop, sits at bottom on mobile) -->
+            <div class="col-lg-4" id="cart-section">
+                <div class="cart sticky-lg-top p-4 bg-light border rounded">
+                    <h2>Shopping Cart</h2>
+                    <hr>
+                    <div class="mb-2">
+                        Items: <span id="cart-items" class="fw- text-"></span>
+                    <ul id="cart-items-list"></ul>
+                    </div>
+                    <div class="mb-2">
+                        No of Items : <span id="item-count" class="fw-bold text-success">0</span>
+                    </div>
+                    <div class="cart-total mb-4">
+                        Total price: <span id="total-price" class="fw-bold text-danger">Rs 0.00</span>
+                    </div>
+                    <button class="btn btn-secondary w-100 py-2 mb-2 fw-bold" onclick="clearCart()">Clear Cart</button>
+                    <button class="btn btn-success w-100 py-2 fw-bold" onclick="alert('This option will updated soon,Thank you! ~ Saichappa')">Pay Now</button>
+                </div>  
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer Area -->
+    <footer class="bg-light text-center border-top mt-5 py-3">
+        <div>© 2026 Copyright: Saichappa</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
